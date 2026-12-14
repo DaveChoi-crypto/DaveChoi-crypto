@@ -31,31 +31,55 @@ Currently working on: a Streamlit app that predicts loan default risk with Lendi
 
 A four-person consulting project for QM 389 on how people use six USDA.gov pages, presented to USDA executives in December 2026. I built the data pipeline, the bot screening and the Streamlit app. We found that about 55% of 15.2 million sessions looked automated. After removing them, new US mobile visitors were the biggest group that needed help.
 
-Skills: Python, Streamlit, scikit-learn (Isolation Forest)
+**Skills:** Python · Streamlit · scikit-learn (Isolation Forest)
 
 [![Live demo](https://img.shields.io/badge/Live_Demo-1a1a2e?style=for-the-badge)](https://usda-web-insights-team5.streamlit.app/)
 [![Code](https://img.shields.io/badge/View_Code-1a1a2e?style=for-the-badge)](https://github.com/DaveChoi-crypto/usda-web-insights)
 
 ### Lending Club risk advisor
 
-A web app that estimates the default risk of a loan and uses an LLM (Groq) to explain the result in plain language.
+A web app that estimates the default risk of a loan with gradient boosting (AUC 0.734) and uses an LLM (Groq) to explain each score.
 
-Skills: Python, Streamlit, Groq API
+**Skills:** Python · Streamlit · Groq API
 
 [![Live demo](https://img.shields.io/badge/Live_Demo-1a1a2e?style=for-the-badge)](https://lending-club-risk-advisor.streamlit.app/)
 [![Code](https://img.shields.io/badge/View_Code-1a1a2e?style=for-the-badge)](https://github.com/DaveChoi-crypto/lending-club-risk-advisor)
+
+### Purdue's crowds in the Big Ten
+
+A Streamlit dashboard on Big Ten women's basketball attendance from 2016-17 to 2025-26, built for the Boiler Up Hammer Data Challenge 2026. Purdue was top three every season before COVID, and its best finish since then is 6th.
+
+**Skills:** Python · Streamlit · scikit-learn (k-means, random forest) · Groq API
+
+[![Code](https://img.shields.io/badge/View_Code-1a1a2e?style=for-the-badge)](https://github.com/DaveChoi-crypto/purdue-wbb-crowds)
 
 ### NovaRetail dashboard
 
 An interactive sales dashboard with an AI chatbot tab, made for a team class project. I built the dashboard and ran the live demo in our presentation.
 
-Skills: Python, Streamlit, Groq API
+**Skills:** Python · Streamlit · Groq API
+
+[![Code](https://img.shields.io/badge/View_Code-1a1a2e?style=for-the-badge)](https://github.com/DaveChoi-crypto/Challenge-2_Interactive-dashboard-for-Nova-Retail_Team-5-)
 
 ### Soundcore customer service chatbot
 
 A chatbot on Dify.ai that answers questions about 11 Anker Soundcore earbuds and headphones. I collected the product data from Amazon listings by hand and added a question classifier so it could handle mixed questions better.
 
-Skills: Dify.ai, prompt design
+**Skills:** Dify.ai · prompt design
+
+### IBM employee attrition
+
+A class project on why employees leave, using IBM's attrition data. I did a predictive analysis in Python with a partner for MIS 388, and our QM 389 team built a K-Means clustering app where I presented the app design and build process.
+
+**Skills:** Python · K-Means · predictive modeling
+
+### CDC 2025 births dashboard
+
+A dashboard on CDC provisional birth data for 2025 with an AI chatbot.
+
+**Skills:** Python · Groq API
+
+[![Code](https://img.shields.io/badge/View_Code-1a1a2e?style=for-the-badge)](https://github.com/DaveChoi-crypto/CDC-2025-Dashboard-with-AI-Chatbot)
 
 ## Experience
 
